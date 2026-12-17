@@ -6,20 +6,13 @@
 <atom:link href="https://feuerlord2.github.io/Indiegala-RSS-Site/games.rss" rel="self" type="application/rss+xml"/>
 <description>New game bundles on IndieGala, tracked via barter.vg.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:14:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:33:45 +0000</lastBuildDate>
 <item>
 <title>Cursed Gate Bundle</title>
 <link>https://www.indiegala.com/bundle/cursed-gate-bundle</link>
 <guid isPermaLink="false">barter-bundle-9345</guid>
 <description>IndieGala bundle: Cursed Gate Bundle. Contains 9 games. Available until Mon, 18 Jan 2027 11:59:00 +0000.</description>
 <pubDate>Wed, 18 Nov 2026 14:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Power Halt Bundle</title>
-<link>https://www.indiegala.com/bundle/power-halt-bundle</link>
-<guid isPermaLink="false">barter-bundle-9250</guid>
-<description>IndieGala bundle: Power Halt Bundle. Contains 9 games. Available until Wed, 16 Dec 2026 16:12:00 +0000.</description>
-<pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
