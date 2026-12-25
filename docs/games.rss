@@ -6,7 +6,14 @@
 <atom:link href="https://feuerlord2.github.io/Indiegala-RSS-Site/games.rss" rel="self" type="application/rss+xml"/>
 <description>New game bundles on IndieGala, tracked via barter.vg.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:33:45 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:36:04 +0000</lastBuildDate>
+<item>
+<title>Pixel Traditions Bundle 6</title>
+<link>https://www.indiegala.com/bundle/pixel-traditions6-bundle</link>
+<guid isPermaLink="false">barter-bundle-9444</guid>
+<description>IndieGala bundle: Pixel Traditions Bundle 6. Contains 8 games. Available until Fri, 22 Jan 2027 09:01:00 +0000.</description>
+<pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Cursed Gate Bundle</title>
 <link>https://www.indiegala.com/bundle/cursed-gate-bundle</link>
